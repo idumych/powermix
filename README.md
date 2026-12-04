@@ -60,6 +60,18 @@ including the sample mixes that came with BeOS 5.
   "PowerMix output" (on Linux an ALSA sequencer port). Point Hydrogen's
   MIDI input at it (with MIDI clock and transport input on) and the drums
   play along with every take, from their beginning.
+  For programs that don't follow MIDI clock, such as
+  [Kasen](https://github.com/rations/kasen) on Renku, each take also sends
+  CC 118 on channel 16 when it starts and CC 119 when it ends. In Kasen,
+  open Options ▸ MIDI Control, pick "PowerMix output" as the Control input
+  and add two mappings, "Transport play" and "Transport stop". Click the
+  first one's Learn, then start a take and stop it. Start another take
+  (Kasen starts playing), click the second one's Learn, stop the take, and
+  stop Kasen by hand. From then on Kasen plays and stops with every take.
+  It keeps its own tempo, so give it PowerMix's.
+
+  ![Kasen's MIDI Control window with PowerMix's two CCs learned](docs/screenshots/kasen-midi-control.png)
+  ![Kasen playing along with a take in PowerMix on Renku](docs/screenshots/renku-kasen.png)
 - **Moves** (floor automation, as Ardour automates a mix): turn on Tracks ▸
   Record moves (or the inspector's button) and drag a track while the mix
   plays, in the 3D view, with the arrows or on the inspector's floor plan.

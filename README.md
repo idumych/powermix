@@ -68,7 +68,8 @@ including the sample mixes that came with BeOS 5.
   first one's Learn, then start a take and stop it. Start another take
   (Kasen starts playing), click the second one's Learn, stop the take, and
   stop Kasen by hand. From then on Kasen plays and stops with every take.
-  It keeps its own tempo, so give it PowerMix's.
+  It keeps its own tempo, so give it PowerMix's. After restarting
+  PowerMix, pick "PowerMix output" in Kasen again.
 
   ![Kasen's MIDI Control window with PowerMix's two CCs learned](docs/screenshots/kasen-midi-control.png)
   ![Kasen playing along with a take in PowerMix on Renku](docs/screenshots/renku-kasen.png)
@@ -136,7 +137,7 @@ Not (yet) like the original:
 
 | Platform | Package | Tested |
 |---|---|---|
-| Haiku R1/beta6, Renku (x86_64) | `.hpkg` | installed and run in a Haiku R1/beta6 VM (QEMU): the release's script checks (open, export, import, modern look, fades and moves saved and reopened, undo and redo) and screenshots; recording a take from a tone fed into the VM's sound card input. Record from and MIDI clock are untested on Haiku |
+| Haiku R1/beta6, Renku (x86_64) | `.hpkg` | installed and run in a Haiku R1/beta6 VM (QEMU): the release's script checks (open, export, import, modern look, fades and moves saved and reopened, undo and redo) and screenshots; recording a take from a tone fed into the VM's sound card input. On Renku x86_64 (nightly build00109, QEMU): takes with MIDI clock and the CCs read by a Midi Kit listener, and Kasen 0.7.0 learning them and playing and stopping with each take. Record from is untested on Haiku |
 | Linux (x86_64, aarch64) | AppImage through [Hokku](https://github.com/idumych/hokku) | x86_64: run under Xvfb (X11) for the release's script checks; recording from a test file through Hokku's capture, Record from another program's stream (PulseAudio/PipeWire) and MIDI clock read with `aseqdump`; both started in CI under X11 and headless Wayland |
 | Renku OS (arm64) | `.hpkg` | run on Renku OS's arm64 image in emulated QEMU: the release's script checks, and playback and recording a take through an emulated Intel HDA card; MIDI clock and real hardware are untested |
 

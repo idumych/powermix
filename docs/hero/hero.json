@@ -1,0 +1,14 @@
+{
+  "name": "PowerMix",
+  "title": ["Mix in 3D,", "like BeOS 5."],
+  "subtitle": ["Drag each track around a floor to pan it", "and set its level, in the spirit of 3dmiX."],
+  "chips": [["Haiku", ".hpkg"], ["Renku OS", ".hpkg"], ["Linux", "Hokku"], ["MIDI", "Kasen"]],
+  "footer": "3D mixer  ·  tracks  ·  sound editor",
+  "style": "beos",
+  "cards": [
+    {"path": "../screenshots/haiku-tracks.png", "caption": "Tracks", "crop": [0, 22, 713, 432], "x": 585, "y": 46, "width": 310, "angle": 3},
+    {"path": "../screenshots/haiku-modern.png", "caption": "The modern look", "x": 925, "y": 26, "width": 330, "angle": -4},
+    {"path": "../screenshots/linux-editor.png", "caption": "Sound editor · Linux", "crop": [0, 23, 606, 331], "x": 600, "y": 390, "width": 290, "angle": -3},
+    {"path": "../screenshots/haiku-mixer.png", "caption": "The 3D mixer", "crop": [0, 22, 713, 432], "x": 790, "y": 250, "width": 420, "angle": 2}
+  ]
+}

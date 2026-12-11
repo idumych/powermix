@@ -1,5 +1,7 @@
 # PowerMix
 
+![PowerMix: Mix in 3D, like BeOS 5. Screenshots of the tracks, the modern look, the sound editor on Linux and the 3D mixer on Haiku](docs/hero.png)
+
 A 3D sound mixer for Haiku and Linux in the spirit of **3dmiX**, the mixer
 that came with BeOS 5. Each track of a mix stands as a translucent column
 on a floor in front of the listener: drag it left or right to pan it,
